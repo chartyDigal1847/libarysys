@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source "../**/*.blade.php";
+@source "../**/*.js";
+@source "../**/*.vue";
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-burgundy: #722F37;
+    --color-burgundy-dark: #5a252c;
+    --color-burgundy-light: #8B3A3A;
+    --color-gold: #D4AF37;
+    --color-gold-light: #F4E4BC;
+    --color-gold-dark: #B8941F;
+    --color-cream: #F5F5DC;
+    --color-cream-dark: #E8E4D9;
+    --color-warm-brown: #3D2817;
+    --color-warm-brown-light: #5C4033;
+    --color-parchment: #F4F1E8;
+}
+
+@layer base {
+    :root {
+        --burgundy: #722F37;
+        --burgundy-dark: #5a252c;
+        --burgundy-light: #8B3A3A;
+        --gold: #D4AF37;
+        --gold-light: #F4E4BC;
+        --gold-dark: #B8941F;
+        --cream: #F5F5DC;
+        --cream-dark: #E8E4D9;
+        --warm-brown: #3D2817;
+        --warm-brown-light: #5C4033;
+        --parchment: #F4F1E8;
+        --gradient-gold: linear-gradient(135deg, #D4AF37 0%, #F4E4BC 50%, #D4AF37 100%);
+        --gradient-burgundy: linear-gradient(135deg, #722F37 0%, #8B3A3A 100%);
+        --shadow-soft: 0 10px 40px -10px rgba(61, 40, 23, 0.2);
+        --shadow-gold: 0 0 40px rgba(212, 175, 55, 0.3);
+    }
+
+    body {
+        @apply bg-gradient-to-br from-parchment to-cream text-warm-brown;
+    }
+}
