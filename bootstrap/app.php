@@ -22,6 +22,7 @@ return Application::configure(basePath: dirname(__DIR__))
 
         $middleware->validateCsrfTokens(except: [
             'library-sys/api/sso/session',
+            'library-sys/api/sso/exchange',
             'api/*',
         ]);
 

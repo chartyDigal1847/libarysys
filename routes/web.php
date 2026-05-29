@@ -9,14 +9,14 @@ Route::get('/', fn () => view('library-sys'));
 Route::prefix('library-sys/api')->group(function () {
 
     // SSO — no auth required
-    Route::post('/sso/exchange', [SsoSessionController::class, 'exchange']);
-    Route::post('/sso/session', [SsoSessionController::class, 'store']);
+    Route::post('/sso/exchange', [SsoSessionController::class, 'exchange'])->block();
+    Route::post('/sso/session', [SsoSessionController::class, 'store'])->block();
 
     // All other routes require portal session
     Route::middleware([\App\Http\Middleware\EnsurePortalSession::class])->group(function () {
 
         // Bootstrap (loads all data for SPA)
-        Route::get('/bootstrap', [LibraryController::class, 'bootstrap']);
+        Route::get('/bootstrap', [LibraryController::class, 'bootstrap'])->block();
 
         // Books
         Route::post('/books',             [LibraryController::class, 'storeBook']);

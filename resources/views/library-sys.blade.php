@@ -12,7 +12,7 @@
     <script>
         // ── Module configuration injected from Laravel config ──────────────────
         // This module's own origin — used for API calls
-        window.LIBRARY_SYS_API_BASE = "{{ config('app.url') }}";
+        window.LIBRARY_SYS_API_BASE = "";
 
         // The portal that embeds this module — used for SSO postMessage origin check
         window.PORTAL_ORIGIN = "{{ config('app.portal_url') }}";
