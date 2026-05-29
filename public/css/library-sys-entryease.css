@@ -1,0 +1,28 @@
+/* LibrarySys — DEORIS module polish */
+
+.module-nav,
+.menu .tab-btn {
+    font-size: 0.875rem !important;
+    padding: 7px 12px !important;
+}
+
+.page-head.dash-hero h1,
+.page-head h1 {
+    color: #5c2230 !important;
+    letter-spacing: -0.03em;
+}
+
+.panel,
+.stats-grid .stat-card {
+    border-radius: 12px !important;
+    box-shadow: 0 1px 4px rgba(15, 22, 35, 0.06), 0 8px 24px rgba(15, 22, 35, 0.08) !important;
+}
+
+.panel-header {
+    background: linear-gradient(135deg, #7c3041 0%, #9b3d50 100%) !important;
+    color: #fff !important;
+}
+
+.notice-band.role-guide {
+    display: none !important;
+}

@@ -7,6 +7,8 @@
     <title>LibrarySys - Library Management System</title>
 
     <link rel="stylesheet" href="{{ asset('css/library-sys.css') }}?v={{ file_exists(public_path('css/library-sys.css')) ? filemtime(public_path('css/library-sys.css')) : 1 }}">
+    <link rel="stylesheet" href="{{ asset('css/deoris-module-theme.css') }}?v={{ file_exists(public_path('css/deoris-module-theme.css')) ? filemtime(public_path('css/deoris-module-theme.css')) : 1 }}">
+    <link rel="stylesheet" href="{{ asset('css/library-sys-entryease.css') }}?v={{ file_exists(public_path('css/library-sys-entryease.css')) ? filemtime(public_path('css/library-sys-entryease.css')) : 1 }}">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <script>
